@@ -37,8 +37,8 @@ export default function Contact({ profile }: { profile: Profile }) {
     <section id="contact" className="section-anchor py-20">
       <div className="container-page">
         <div className="overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.06] to-white/[0.02]">
-          <div className="grid lg:grid-cols-[0.95fr_1.05fr]">
-            <div className="border-b border-white/10 p-7 sm:p-10 lg:border-b-0 lg:border-r">
+          <div className="grid min-w-0 lg:grid-cols-[0.95fr_1.05fr]">
+            <div className="min-w-0 border-b border-white/10 p-7 sm:p-10 lg:border-b-0 lg:border-r">
               <p className="eyebrow">Get in touch</p>
               <h2 className="section-title mt-3">Let&apos;s build something together.</h2>
               <p className="mt-4 text-sm leading-relaxed text-slate-400">
@@ -94,7 +94,7 @@ export default function Contact({ profile }: { profile: Profile }) {
               </div>
             </div>
 
-            <form onSubmit={handleSubmit} className="p-7 sm:p-10">
+            <form onSubmit={handleSubmit} className="min-w-0 p-7 sm:p-10">
               <div className="grid gap-4 sm:grid-cols-2">
                 <Field label="Name" htmlFor="name">
                   <input
@@ -184,7 +184,7 @@ export default function Contact({ profile }: { profile: Profile }) {
 }
 
 const inputClass =
-  "w-full rounded-xl border border-white/10 bg-ink-900/60 px-4 py-2.5 text-base text-slate-100 outline-none transition-colors placeholder:text-slate-500 focus:border-accent-400/60 focus:ring-2 focus:ring-accent-400/15 sm:text-sm";
+  "w-full min-w-0 rounded-xl border border-white/10 bg-ink-900/60 px-4 py-2.5 text-base text-slate-100 outline-none transition-colors placeholder:text-slate-500 focus:border-accent-400/60 focus:ring-2 focus:ring-accent-400/15 sm:text-sm";
 
 function Field({
   label,
