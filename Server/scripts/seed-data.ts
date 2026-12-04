@@ -1,6 +1,7 @@
 import type { ProfileDocument } from "../src/lib/models/Profile";
 import type { ProjectDocument } from "../src/lib/models/Project";
 import type { SkillDocument } from "../src/lib/models/Skill";
+import type { ExperienceDocument } from "../src/lib/models/Experience";
 import type { EducationDocument } from "../src/lib/models/Education";
 import type { ActivityDocument } from "../src/lib/models/Activity";
 
@@ -12,12 +13,12 @@ export const seedProfile: ProfileDocument = {
   email: "naimur.turjo03@gmail.com",
   phone: "01736354723",
   summary:
-    "Software Engineering graduate with a strong foundation in full-stack web development using React, Node.js, Express, MongoDB and MySQL. Passionate about building scalable web applications and interested in Machine Learning and Data Science. I can also build websites using AI tools such as Claude and OpenCode.",
+    "Software Engineering graduate with a major in Data Science and hands-on experience in full-stack web application development. Skilled in JavaScript, React.js, Node.js, Express.js, MongoDB and MySQL, with experience building and maintaining web applications, implementing REST APIs, managing databases and working with authentication systems. Passionate about solving real-world problems through software development and continuously learning modern technologies.",
   objective:
-    "Seeking an entry-level Software Engineer position where I can contribute to real products while continuing to grow technically across the stack.",
+    "Currently interning at NestCode, building and maintaining web applications for US-based clients. Seeking an entry-level Software Engineer position where I can contribute to real products while continuing to grow across the stack.",
   availability: "Open to entry-level Software Engineer roles",
-  resumeUrl: "/resume/Md_Naimur_Rahman_Dev_Resume.pdf",
-  photoUrl: "/naimur.png",
+  resumeUrl: "/resume/Md_Naimur_Rahman_Professional_CV.pdf",
+  photoUrl: "/naimur-formal.png",
   links: [
     { label: "GitHub", href: "https://github.com/NaimurGit" },
     {
@@ -59,7 +60,7 @@ export const seedProjects: ProjectDocument[] = [
     title: "TurjoFolio",
     tagline: "MERN portfolio with a Next.js API",
     description:
-      "This very portfolio: a React + Vite frontend powered by a Next.js REST API and MongoDB. Content for projects, skills, education and activities is served from the database so it can be updated without touching the UI.",
+      "This very portfolio: a React + Vite frontend powered by a Next.js REST API and MongoDB. Content for projects, skills, experience, education and activities is served from the database so it can be updated without touching the UI.",
     highlights: [
       "React frontend with a clean, responsive dark UI",
       "Next.js route handlers backed by Mongoose models",
@@ -94,18 +95,26 @@ export const seedProjects: ProjectDocument[] = [
 
 export const seedSkills: SkillDocument[] = [
   {
-    group: "Languages",
-    items: ["JavaScript", "Python", "HTML", "CSS"],
+    group: "Languages & Frameworks",
+    items: ["JavaScript", "Python", "Node.js", "Express.js"],
     order: 1,
   },
   {
     group: "Frontend",
-    items: ["React.js", "React Router", "Tailwind CSS", "DaisyUI", "Vite"],
+    items: [
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "React.js",
+      "React Router",
+      "Vite",
+      "DaisyUI",
+    ],
     order: 2,
   },
   {
-    group: "Backend & Data",
-    items: ["Node.js", "Express.js", "REST APIs", "MongoDB", "MySQL", "Firebase"],
+    group: "Database & APIs",
+    items: ["MySQL", "MongoDB", "Database Management", "REST API Integration"],
     order: 3,
   },
   {
@@ -114,7 +123,7 @@ export const seedSkills: SkillDocument[] = [
       "Git",
       "GitHub",
       "Firebase",
-      "Software Testing",
+      "Manual Software Testing",
       "Deployment",
       "AI-assisted development (Claude, OpenCode)",
     ],
@@ -124,6 +133,34 @@ export const seedSkills: SkillDocument[] = [
     group: "Soft Skills",
     items: ["Teamwork", "Time Management", "Communication"],
     order: 5,
+  },
+];
+
+export const seedExperience: ExperienceDocument[] = [
+  {
+    role: "Intern",
+    company: "NestCode",
+    location: "219 West Pirerbagh, 60 Feet Road, Mirpur, Dhaka",
+    period: "Present",
+    type: "Professional Experience",
+    summary: "",
+    bullets: [
+      "Develop and maintain a web-based property management application serving US-based clients.",
+      "Contribute to application development, troubleshooting and deployment.",
+      "Collaborate with team members on ongoing development and maintenance.",
+    ],
+    order: 1,
+  },
+  {
+    role: "Full-Stack Web Development Trainee",
+    company: "NestCode",
+    location: "219 West Pirerbagh, 60 Feet Road, Mirpur, Dhaka",
+    period: "Training",
+    type: "Professional Training",
+    summary:
+      "Training topics: React.js, JavaScript, MySQL, REST APIs, HTML, CSS, Tailwind CSS, Git & GitHub, database management, software testing and web application development.",
+    bullets: [],
+    order: 2,
   },
 ];
 
@@ -146,7 +183,7 @@ export const seedEducation: EducationDocument[] = [
   },
   {
     degree: "Secondary School Certificate (Science)",
-    institution: "Harimohan Govt. High School",
+    institution: "Harimohan Government High School",
     location: "Chapainawabgonj Sadar, Chapainawabgonj",
     session: "2019",
     result: "GPA 5.00 / 5.00",
@@ -154,7 +191,7 @@ export const seedEducation: EducationDocument[] = [
   },
   {
     degree: "Junior School Certificate",
-    institution: "Harimohan Govt. High School",
+    institution: "Harimohan Government High School",
     location: "Chapainawabgonj Sadar, Chapainawabgonj",
     session: "2016",
     result: "GPA 5.00 / 5.00 (Scholarship in General Category)",
@@ -164,15 +201,36 @@ export const seedEducation: EducationDocument[] = [
 
 export const seedActivities: ActivityDocument[] = [
   {
+    title: "Executive - Development Wing",
+    detail:
+      "Served as Executive of the Development wing, building leadership, communication, teamwork, organization and management skills.",
+    year: "",
+    order: 1,
+  },
+  {
+    title: "Volunteer - Event Management",
+    detail:
+      "Contributed to event planning, coordination and execution at Daffodil International University.",
+    year: "",
+    order: 2,
+  },
+  {
     title: "Volunteer - Bangladesh Cyber Security Awareness Day",
     detail: "Hosted by Daffodil International University.",
     year: "2023",
-    order: 1,
+    order: 3,
   },
   {
     title: "Volunteer - Software Engineering Club Programme",
     detail: "Supported club events and student activities at DIU.",
     year: "2023",
-    order: 2,
+    order: 4,
+  },
+  {
+    title: "Personal software development & technical learning",
+    detail:
+      "Continuously building personal software projects and strengthening technical skills through self-driven learning.",
+    year: "",
+    order: 5,
   },
 ];

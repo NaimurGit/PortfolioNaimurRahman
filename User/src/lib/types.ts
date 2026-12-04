@@ -40,6 +40,18 @@ export interface SkillGroup {
   order: number;
 }
 
+export interface Experience {
+  _id: string;
+  role: string;
+  company: string;
+  location: string;
+  period: string;
+  type: string;
+  summary: string;
+  bullets: string[];
+  order: number;
+}
+
 export interface Education {
   _id: string;
   degree: string;
@@ -62,6 +74,7 @@ export interface Portfolio {
   profile: Profile;
   projects: Project[];
   skills: SkillGroup[];
+  experience: Experience[];
   education: Education[];
   activities: Activity[];
 }

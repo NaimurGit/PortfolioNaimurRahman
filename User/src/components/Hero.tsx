@@ -79,14 +79,14 @@ export default function Hero({ profile }: { profile: Profile }) {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-sm animate-fade-up [animation-delay:150ms]">
+        <div className="relative mx-auto w-full max-w-[17rem] animate-fade-up [animation-delay:150ms] sm:max-w-sm">
           <div className="absolute inset-0 -z-10 translate-y-6 rounded-[2rem] bg-gradient-to-br from-accent-500/30 via-indigo-500/20 to-transparent blur-2xl" />
           <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-b from-white/[0.08] to-white/[0.02] p-2">
             <div className="overflow-hidden rounded-[1.6rem] bg-gradient-to-b from-slate-800 to-ink-900">
               <img
                 src={profile.photoUrl}
                 alt={`Portrait of ${profile.name}`}
-                className="h-[26rem] w-full object-cover object-top animate-float"
+                className="h-[19rem] w-full object-cover object-top animate-float sm:h-[26rem]"
                 loading="eager"
               />
             </div>

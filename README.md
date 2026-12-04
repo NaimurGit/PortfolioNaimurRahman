@@ -83,6 +83,7 @@ Any origin calling the API must be listed in `CORS_ORIGIN` on the server.
 | GET    | `/api/profile`    | Profile / hero data                          |
 | GET    | `/api/projects`   | Projects                                     |
 | GET    | `/api/skills`     | Skill groups                                 |
+| GET    | `/api/experience` | Work experience and training                 |
 | GET    | `/api/education`  | Education history                            |
 | GET    | `/api/activities` | Extra-curricular activities                  |
 | POST   | `/api/contact`    | Save a contact message to MongoDB            |
@@ -106,15 +107,15 @@ Server/
    └─ lib/
       ├─ api.ts           # CORS helpers / response shapers
       ├─ db.ts            # cached Mongoose connection
-      └─ models/          # Profile, Project, Skill, Education, Activity, Message
+      └─ models/          # Profile, Project, Skill, Experience, Education, Activity, Message
 
 User/
 ├─ public/
-│  ├─ naimur.png          # hero portrait
+│  ├─ naimur-formal.png   # hero portrait
 │  ├─ favicon.png
 │  └─ resume/…pdf         # downloadable CV
 └─ src/
-   ├─ components/         # Navbar, Hero, About, Projects, Skills, Education, Contact, Footer
+   ├─ components/         # Navbar, Hero, About, Experience, Projects, Skills, Education, Contact, Footer
    ├─ lib/api.ts          # fetch helpers against VITE_API_URL
    └─ App.tsx
 ```

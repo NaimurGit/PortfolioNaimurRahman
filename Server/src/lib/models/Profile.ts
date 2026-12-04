@@ -39,8 +39,8 @@ const profileSchema = new Schema<ProfileDocument>(
     summary: { type: String, default: "" },
     objective: { type: String, default: "" },
     availability: { type: String, default: "" },
-    resumeUrl: { type: String, default: "/resume/Md_Naimur_Rahman_Dev_Resume.pdf" },
-    photoUrl: { type: String, default: "/naimur.png" },
+    resumeUrl: { type: String, default: "/resume/Md_Naimur_Rahman_Professional_CV.pdf" },
+    photoUrl: { type: String, default: "/naimur-formal.png" },
     links: { type: [contactLinkSchema], default: [] },
   },
   { timestamps: true }

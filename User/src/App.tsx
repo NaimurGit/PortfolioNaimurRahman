@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
+import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import Education from "./components/Education";
@@ -47,7 +48,7 @@ export default function App() {
   if (state.status === "loading") return <LoadingScreen />;
   if (state.status === "error") return <ErrorScreen message={state.message} onRetry={load} />;
 
-  const { profile, projects, skills, education, activities } = state.data;
+  const { profile, projects, skills, experience, education, activities } = state.data;
 
   return (
     <>
@@ -55,6 +56,7 @@ export default function App() {
       <main>
         <Hero profile={profile} />
         <About profile={profile} />
+        <Experience experience={experience} />
         <Projects projects={projects} />
         <Skills skills={skills} />
         <Education education={education} activities={activities} />
