@@ -184,7 +184,7 @@ export default function Contact({ profile }: { profile: Profile }) {
 }
 
 const inputClass =
-  "w-full rounded-xl border border-white/10 bg-ink-900/60 px-4 py-2.5 text-sm text-slate-100 outline-none transition-colors placeholder:text-slate-500 focus:border-accent-400/60 focus:ring-2 focus:ring-accent-400/15";
+  "w-full rounded-xl border border-white/10 bg-ink-900/60 px-4 py-2.5 text-base text-slate-100 outline-none transition-colors placeholder:text-slate-500 focus:border-accent-400/60 focus:ring-2 focus:ring-accent-400/15 sm:text-sm";
 
 function Field({
   label,
