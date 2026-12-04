@@ -59,14 +59,22 @@
   html {
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
   }
 
   body {
     @apply bg-ink-950 text-slate-300 font-sans;
+    overflow-x: hidden;
     background-image:
       radial-gradient(60rem 60rem at 15% -10%, rgba(56, 189, 248, 0.12), transparent 60%),
       radial-gradient(45rem 45rem at 90% 10%, rgba(129, 140, 248, 0.1), transparent 55%);
-    background-attachment: fixed;
+    background-attachment: scroll;
+  }
+
+  @media (min-width: 1024px) {
+    body {
+      background-attachment: fixed;
+    }
   }
 
   ::selection {

@@ -56,17 +56,6 @@ export default function Education({ education, activities }: EducationProps) {
                 </li>
               ))}
             </ul>
-
-            <div className="mt-6 rounded-2xl border border-white/8 bg-white/[0.03] p-4">
-              <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">
-                Languages
-              </h4>
-              <ul className="mt-3 space-y-2 text-sm text-slate-300">
-                <li>Bangla <span className="text-slate-500">— Native</span></li>
-                <li>English <span className="text-slate-500">— Professional</span></li>
-                <li>Hindi <span className="text-slate-500">— Conversational</span></li>
-              </ul>
-            </div>
           </div>
         </div>
       </div>

@@ -15,7 +15,7 @@ export const seedProfile: ProfileDocument = {
   summary:
     "Software Engineering graduate with a major in Data Science and hands-on experience in full-stack web application development. Skilled in JavaScript, React.js, Node.js, Express.js, MongoDB and MySQL, with experience building and maintaining web applications, implementing REST APIs, managing databases and working with authentication systems. Passionate about solving real-world problems through software development and continuously learning modern technologies.",
   objective:
-    "Currently interning at NestCode, building and maintaining web applications for US-based clients. Seeking an entry-level Software Engineer position where I can contribute to real products while continuing to grow across the stack.",
+    "Seeking an entry-level Software Engineer position where I can contribute to real products while continuing to grow across the stack, building on internship experience at NestCode.",
   availability: "Open to entry-level Software Engineer roles",
   resumeUrl: "/resume/Md_Naimur_Rahman_Professional_CV.pdf",
   photoUrl: "/naimur-formal.png",
@@ -141,7 +141,7 @@ export const seedExperience: ExperienceDocument[] = [
     role: "Intern",
     company: "NestCode",
     location: "219 West Pirerbagh, 60 Feet Road, Mirpur, Dhaka",
-    period: "Present",
+    period: "October 2026 - November 2026",
     type: "Professional Experience",
     summary: "",
     bullets: [
@@ -161,6 +161,17 @@ export const seedExperience: ExperienceDocument[] = [
       "Training topics: React.js, JavaScript, MySQL, REST APIs, HTML, CSS, Tailwind CSS, Git & GitHub, database management, software testing and web application development.",
     bullets: [],
     order: 2,
+  },
+  {
+    role: "AI Driven Marketing & Video Editing",
+    company: "Sky Tech",
+    location: "Rajlokkhi, Uttora, Dhaka",
+    period: "Ongoing",
+    type: "Professional Training",
+    summary:
+      "Ongoing training in AI-driven marketing and video editing, combining creative content production with modern AI tools.",
+    bullets: [],
+    order: 3,
   },
 ];
 

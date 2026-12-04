@@ -36,11 +36,11 @@ export default function Navbar({ name }: { name: string }) {
       }`}
     >
       <nav className="container-page flex h-16 items-center justify-between">
-        <a href="#top" className="flex items-center gap-2.5">
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-accent-500/15 font-display text-sm font-bold text-accent-300 ring-1 ring-inset ring-accent-400/30">
+        <a href="#top" className="flex min-w-0 items-center gap-2.5">
+          <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-accent-500/15 font-display text-sm font-bold text-accent-300 ring-1 ring-inset ring-accent-400/30">
             {initials}
           </span>
-          <span className="font-display text-sm font-semibold tracking-wide text-white">
+          <span className="truncate font-display text-sm font-semibold tracking-wide text-white">
             {name}
           </span>
         </a>

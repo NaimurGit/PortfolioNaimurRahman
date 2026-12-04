@@ -123,5 +123,7 @@ User/
 ## Notes
 
 - `Server/.env.local` and `User/.env.local` are git-ignored — keep real credentials out of git.
-- Contact messages are stored in the `messages` collection; nothing sends email yet.
+- Contact messages are stored in the `messages` collection and forwarded to the inbox set by
+  `CONTACT_INBOX_EMAIL` (via FormSubmit). The first forwarding triggers a one-time activation
+  email that must be confirmed.
 - `npm run build` works in both folders for production builds.

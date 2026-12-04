@@ -6,7 +6,7 @@ export default function Hero({ profile }: { profile: Profile }) {
 
   return (
     <section id="top" className="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
-      <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[32rem] w-[32rem] -translate-x-1/2 rounded-full bg-accent-500/20 blur-[120px] animate-pulse-slow" />
+      <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[32rem] w-[32rem] -translate-x-1/2 rounded-full bg-accent-500/20 blur-[120px] sm:animate-pulse-slow" />
 
       <div className="container-page grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="animate-fade-up">
@@ -86,7 +86,7 @@ export default function Hero({ profile }: { profile: Profile }) {
               <img
                 src={profile.photoUrl}
                 alt={`Portrait of ${profile.name}`}
-                className="h-[19rem] w-full object-cover object-top animate-float sm:h-[26rem]"
+                className="h-[19rem] w-full object-cover object-top sm:h-[26rem] sm:animate-float"
                 loading="eager"
               />
             </div>
@@ -100,6 +100,17 @@ export default function Hero({ profile }: { profile: Profile }) {
           <div className="absolute -right-3 top-10 hidden rounded-xl border border-white/10 bg-ink-900/90 px-4 py-3 backdrop-blur-md sm:block">
             <p className="font-display text-xl font-semibold text-white">MERN</p>
             <p className="text-[11px] uppercase tracking-wider text-slate-400">Stack</p>
+          </div>
+
+          <div className="mt-4 flex items-stretch justify-center gap-3 sm:hidden">
+            <div className="flex-1 rounded-xl border border-white/10 bg-ink-900/90 px-4 py-3 text-center backdrop-blur-md">
+              <p className="font-display text-lg font-semibold text-white">3.61</p>
+              <p className="text-[10px] uppercase tracking-wider text-slate-400">CGPA / 4.00</p>
+            </div>
+            <div className="flex-1 rounded-xl border border-white/10 bg-ink-900/90 px-4 py-3 text-center backdrop-blur-md">
+              <p className="font-display text-lg font-semibold text-white">MERN</p>
+              <p className="text-[10px] uppercase tracking-wider text-slate-400">Stack</p>
+            </div>
           </div>
         </div>
       </div>
