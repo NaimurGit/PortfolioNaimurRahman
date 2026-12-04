@@ -3,11 +3,11 @@ import type { Project } from "../lib/types";
 
 function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="glass-card group flex flex-col p-6 sm:p-7">
+    <article className="glass-card group flex min-w-0 flex-col p-6 sm:p-7">
       <div className="flex items-start justify-between gap-4">
-        <div>
+        <div className="min-w-0">
           <span className="eyebrow">{project.category}</span>
-          <h3 className="mt-2 font-display text-xl font-semibold text-white">
+          <h3 className="mt-2 break-words font-display text-xl font-semibold text-white">
             {project.title}
           </h3>
           <p className="mt-1 text-sm text-accent-300/90">{project.tagline}</p>
@@ -44,7 +44,7 @@ function ProjectCard({ project }: { project: Project }) {
         ))}
       </div>
 
-      <div className="mt-6 flex items-center gap-3 border-t border-white/8 pt-5">
+      <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-white/8 pt-5">
         {project.liveUrl ? (
           <a
             href={project.liveUrl}
